@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Special Invite 💖</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+
+            background: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4M6abaxLEbzJnmRJ8Gl5JcUk1spwsaSZy6RYtjx1saw&s=10') no-repeat center center fixed;
+            background-size: 85%;
+            background-color: #000;
+
+            color: #fff;
+            text-align: center;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.5);
+            z-index: -1;
+        }
+
+        .container {
+            padding: 80px 20px;
+        }
+
+        .card {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 30px;
+            border-radius: 15px;
+            display: inline-block;
+        }
+
+        h1 {
+            font-size: 3em;
+        }
+
+        p {
+            font-size: 1.3em;
+        }
+
+        button {
+            background: #fff;
+            color: #ff6b81;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            border-radius: 30px;
+            cursor: pointer;
+            margin: 10px;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            transform: scale(1.1);
+        }
+
+        select {
+            padding: 10px;
+            font-size: 1em;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+
+        #response {
+            margin-top: 20px;
+            font-size: 1.5em;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+        <h1>Hey Beautiful</h1>
+        <p>
+            Happy 2 1/2 Years!<br><br>
+            How about I take you on a nice date 💕
+        </p>
+
+        <h2>Will you go on a date with me?</h2>
+
+        <button onclick="yesClicked()">Yes </button>
+        <button onclick="noClicked()">Yes (With Rizz) </button>
+
+        <div id="timeSection" style="display:none;">
+            <h3>Pick a time ⏰</h3>
+            <select id="timeSelect">
+                <option value="">-- Choose a time --</option>
+                <option>5:00 PM</option>
+                <option>6:00 PM</option>
+                <option>7:00 PM</option>
+                <option>8:00 PM</option>
+                <option>9:00 PM</option>
+            </select>
+            <br>
+            <button onclick="confirmTime()">Confirm 💖</button>
+        </div>
+
+        <div id="response"></div>
+    </div>
+</div>
+
+<script>
+function yesClicked() {
+    document.getElementById("response").innerHTML = "YAY!! Pick a time 😍💖";
+    document.getElementById("timeSection").style.display = "block";
+}
+
+function noClicked() {
+    document.getElementById("response").innerHTML = "OKK we feeling frisky. Pick a time 💕";
+    document.getElementById("timeSection").style.display = "block";
+}
+
+function confirmTime() {
+    const time = document.getElementById("timeSelect").value;
+
+    if (time === "") {
+        document.getElementById("response").innerHTML = "Pick a time please";
+    } else {
+        document.getElementById("response").innerHTML = 
+            "Perfect 😍 I'll see you at " + time + " 💕";
+    }
+}
+</script>
+
+</body>
+</html>
